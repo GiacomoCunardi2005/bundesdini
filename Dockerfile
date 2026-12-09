@@ -1,0 +1,8 @@
+FROM php:8.4-cli
+
+WORKDIR /app
+COPY router.php ./
+COPY public/ ./public/
+
+EXPOSE 8080
+CMD ["php", "-S", "0.0.0.0:8080", "-t", "public", "router.php"]

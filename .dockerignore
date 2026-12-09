@@ -1,0 +1,5 @@
+*
+!Dockerfile
+!router.php
+!public/
+!public/**
